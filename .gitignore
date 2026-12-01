@@ -1,0 +1,4 @@
+.zcode/workflow-drafts/
+.zcode/workflow-runs/
+.tmp/
+node_modules/
